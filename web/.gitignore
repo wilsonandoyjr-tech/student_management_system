@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.postgres-data/
+
+api/node_modules/
+api/dist/
+api/.env
+api/prisma/dev.db
+api/prisma/dev.db-journal
+
+web/node_modules/
+web/dist/
+web/.env
+
+*.tsbuildinfo

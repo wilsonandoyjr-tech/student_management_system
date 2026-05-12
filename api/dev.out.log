@@ -1,0 +1,352 @@
+
+> school-mngt-system-api@0.1.0 dev
+> tsx watch src/index.ts
+
+[15:21:59.451] [32mINFO[39m: [36mserver started[39m
+    [35mport[39m: 3000
+[15:22:43.438] [33mWARN[39m: [36mInvalid refresh token[39m
+    [35mrequestId[39m: "019e1b11-0a95-7668-b9e1-1d80fb5f04d0"
+    [35mstatusCode[39m: 401
+    [35mcode[39m: "UNAUTHORIZED"
+    [35mmethod[39m: "POST"
+    [35mpath[39m: "/api/v1/auth/refresh"
+    [35moperational[39m: true
+    err: {
+      "type": "UnauthorizedError",
+      "message": "Invalid refresh token",
+      "stack":
+          UnauthorizedError: Invalid refresh token
+              at Object.refresh (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:130:13)
+              at async refresh (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\controller.ts:38:18)
+      "statusCode": 401,
+      "code": "UNAUTHORIZED",
+      "details": null,
+      "isOperational": true,
+      "name": "UnauthorizedError"
+    }
+[15:22:43.444] [33mWARN[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b11-0a95-7668-b9e1-1d80fb5f04d0",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 401
+    }
+    [35mresponseTime[39m: 1247
+[15:22:45.142] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b11-132b-7e81-8026-3d15fe48bf33"
+    [35memail[39m: "final-test-1778570563510@example.com"
+[15:22:45.278] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b11-0fb7-730d-b877-1b34487a3da1",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1766
+[15:22:45.910] [32mINFO[39m: [36muser login[39m
+    [35muserId[39m: "019e1b11-132b-7e81-8026-3d15fe48bf33"
+[15:22:45.978] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b11-16d6-75cb-b976-8d71b42b5426",
+      "method": "POST",
+      "url": "/api/v1/auth/login",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 644
+[15:24:11.841] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-6682-71ca-a9ac-929a2fda056b",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 574
+[15:24:14.804] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-72c2-709c-b289-658a60e2ac38",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 401
+[15:24:19.399] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-849f-703a-8001-a3a0145c58f4",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 424
+[15:24:22.956] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-924b-775b-9f2e-336e6e0b56a9",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 481
+[15:24:39.518] [33mWARN[39m: [36mEmail already registered[39m
+    [35mrequestId[39m: "019e1b12-d3e1-77e1-bd91-f433db738e4f"
+    [35mstatusCode[39m: 409
+    [35mcode[39m: "CONFLICT"
+    [35mmethod[39m: "POST"
+    [35mpath[39m: "/api/v1/auth/register"
+    [35moperational[39m: true
+    err: {
+      "type": "ConflictError",
+      "message": "Email already registered",
+      "stack":
+          ConflictError: Email already registered
+              at Object.register (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:74:13)
+              at async register (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\controller.ts:26:18)
+      "statusCode": 409,
+      "code": "CONFLICT",
+      "details": null,
+      "isOperational": true,
+      "name": "ConflictError"
+    }
+[15:24:39.519] [33mWARN[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-d3e1-77e1-bd91-f433db738e4f",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 409
+    }
+    [35mresponseTime[39m: 254
+[15:24:51.716] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b13-01c5-7ee0-97c5-0c8ece3fb969"
+    [35memail[39m: "wilson1@aclcbukidnon.com"
+[15:24:51.838] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b12-fe63-7758-8a16-3c631065f2a3",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1691
+[15:25:39.551] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b13-be8f-735d-b295-5b325c7dc618",
+      "method": "POST",
+      "url": "/api/v1/auth/logout",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 204
+    }
+    [35mresponseTime[39m: 207
+[15:26:06.628] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b14-27c0-7cd3-80e3-c70f3dff3553"
+    [35memail[39m: "buraygelacio1@gmail.com"
+[15:26:06.697] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b14-253b-763d-98d1-42773042874f",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1070
+[15:28:06.559] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b15-f8e4-76a2-ba21-ad916c5bceda",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 1211
+[15:28:29.038] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b16-53c6-7033-8c6b-d9966a7175cd",
+      "method": "POST",
+      "url": "/api/v1/auth/refresh",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 424
+[15:28:53.263] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b16-b237-72c3-ab94-19df9e862d29"
+    [35memail[39m: "buraygelacio2@gmail.com"
+[15:28:53.328] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b16-aed1-74ae-8c14-9b76f2043685",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1406
+[15:29:07.589] [33mWARN[39m: [36mInvalid credentials[39m
+    [35mrequestId[39m: "019e1b16-ea89-72ae-af10-071a4d9e560a"
+    [35mstatusCode[39m: 401
+    [35mcode[39m: "UNAUTHORIZED"
+    [35mmethod[39m: "POST"
+    [35mpath[39m: "/api/v1/auth/login"
+    [35moperational[39m: true
+    err: {
+      "type": "UnauthorizedError",
+      "message": "Invalid credentials",
+      "stack":
+          UnauthorizedError: Invalid credentials
+              at fail (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:99:13)
+              at Object.login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:106:7)
+              at async login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\controller.ts:32:18)
+      "statusCode": 401,
+      "code": "UNAUTHORIZED",
+      "details": null,
+      "isOperational": true,
+      "name": "UnauthorizedError"
+    }
+[15:29:07.590] [33mWARN[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b16-ea89-72ae-af10-071a4d9e560a",
+      "method": "POST",
+      "url": "/api/v1/auth/login",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 401
+    }
+    [35mresponseTime[39m: 381
+[15:29:12.756] [33mWARN[39m: [36mInvalid credentials[39m
+    [35mrequestId[39m: "019e1b16-fef2-75bf-b91f-9ebcfd1e6c52"
+    [35mstatusCode[39m: 401
+    [35mcode[39m: "UNAUTHORIZED"
+    [35mmethod[39m: "POST"
+    [35mpath[39m: "/api/v1/auth/login"
+    [35moperational[39m: true
+    err: {
+      "type": "UnauthorizedError",
+      "message": "Invalid credentials",
+      "stack":
+          UnauthorizedError: Invalid credentials
+              at fail (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:99:13)
+              at Object.login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:106:7)
+              at async login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\controller.ts:32:18)
+      "statusCode": 401,
+      "code": "UNAUTHORIZED",
+      "details": null,
+      "isOperational": true,
+      "name": "UnauthorizedError"
+    }
+[15:29:12.756] [33mWARN[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b16-fef2-75bf-b91f-9ebcfd1e6c52",
+      "method": "POST",
+      "url": "/api/v1/auth/login",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 401
+    }
+    [35mresponseTime[39m: 322
+[15:31:35.934] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b19-2ccd-7283-8fab-8b1e08f350e7"
+    [35memail[39m: "buraygelacio3@gmail.com"
+[15:31:36.056] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b19-28fb-70fe-b0ba-ca9b997fbd75",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1789
+[15:31:45.820] [33mWARN[39m: [36mInvalid credentials[39m
+    [35mrequestId[39m: "019e1b19-54db-724a-bfe6-63d659930b19"
+    [35mstatusCode[39m: 401
+    [35mcode[39m: "UNAUTHORIZED"
+    [35mmethod[39m: "POST"
+    [35mpath[39m: "/api/v1/auth/login"
+    [35moperational[39m: true
+    err: {
+      "type": "UnauthorizedError",
+      "message": "Invalid credentials",
+      "stack":
+          UnauthorizedError: Invalid credentials
+              at fail (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:99:13)
+              at Object.login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\service.ts:106:7)
+              at async login (C:\Users\User\Documents\school-mngt-system\api\src\modules\auth\controller.ts:32:18)
+      "statusCode": 401,
+      "code": "UNAUTHORIZED",
+      "details": null,
+      "isOperational": true,
+      "name": "UnauthorizedError"
+    }
+[15:31:45.820] [33mWARN[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b19-54db-724a-bfe6-63d659930b19",
+      "method": "POST",
+      "url": "/api/v1/auth/login",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 401
+    }
+    [35mresponseTime[39m: 321
+[15:32:33.627] [32mINFO[39m: [36muser registered[39m
+    [35muserId[39m: "019e1b1a-0f5a-7dc0-a4b1-0043e35c1a9b"
+    [35memail[39m: "buraygelacio12@gmail.com"
+[15:32:33.707] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b1a-0cb7-76aa-93bf-84f6095d8ae6",
+      "method": "POST",
+      "url": "/api/v1/auth/register",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 1139
+[15:32:44.063] [32mINFO[39m: [36muser login[39m
+    [35muserId[39m: "019e1b1a-0f5a-7dc0-a4b1-0043e35c1a9b"
+[15:32:44.127] [32mINFO[39m: [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": "019e1b1a-3750-70e9-a8e6-ff0d74ac8ef9",
+      "method": "POST",
+      "url": "/api/v1/auth/login",
+      "remoteAddress": "::1"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 655
+prisma:error Error in PostgreSQL connection: Error { kind: Closed, cause: None }
